@@ -52,4 +52,7 @@
   <Project Path="27_Inheritance_3/27_Inheritance_3.csproj" Id="10261054-fd07-4adf-a9f4-82649304bc74" />
   <Project Path="28_PartialClass/28_PartialClass.csproj" Id="e53e0999-6a12-4b88-9a5e-64215859da5d" />
   <Project Path="28_RestorantUygulamasi/28_RestorantUygulamasi.csproj" Id="f842bb1e-4b21-4a68-a7f9-f7fb534836be" />
+  <Project Path="29_Polymorphism/29_Polymorphism.csproj" Id="17e689db-a948-4723-9147-e7d249bf0f4a" />
+  <Project Path="29_Polymorphism_2/29_Polymorphism_2.csproj" Id="7a626c0e-6e97-4986-8b51-b9aee0bf7f74" />
+  <Project Path="29_Polymorphism_3/29_Polymorphism_3.csproj" Id="44e64b93-684a-450d-a119-09992d418213" />
 </Solution>
