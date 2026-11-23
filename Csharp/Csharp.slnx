@@ -55,4 +55,9 @@
   <Project Path="29_Polymorphism/29_Polymorphism.csproj" Id="17e689db-a948-4723-9147-e7d249bf0f4a" />
   <Project Path="29_Polymorphism_2/29_Polymorphism_2.csproj" Id="7a626c0e-6e97-4986-8b51-b9aee0bf7f74" />
   <Project Path="29_Polymorphism_3/29_Polymorphism_3.csproj" Id="44e64b93-684a-450d-a119-09992d418213" />
+  <Project Path="30_Abstraction/30_Abstraction.csproj" Id="c4109234-749f-407f-a75b-999ea2481484" />
+  <Project Path="30_Abstraction_2/30_Abstraction_2.csproj" Id="abf2623a-8f6a-44f4-b765-60b3b6ee3253" />
+  <Project Path="30_Abstraction_3/30_Abstraction_3.csproj" Id="cc8b1113-730e-48ea-a5d3-d08931d1d33f" />
+  <Project Path="31_Interface/31_Interface.csproj" Id="ffdcd8dc-49e4-4693-8e2c-cce8d190da5d" />
+  <Project Path="31_Interface_2/31_Interface_2.csproj" Id="51cc1e31-c559-4ac3-8a04-b5fffb22076b" />
 </Solution>
