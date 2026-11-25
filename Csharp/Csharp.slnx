@@ -60,4 +60,8 @@
   <Project Path="30_Abstraction_3/30_Abstraction_3.csproj" Id="cc8b1113-730e-48ea-a5d3-d08931d1d33f" />
   <Project Path="31_Interface/31_Interface.csproj" Id="ffdcd8dc-49e4-4693-8e2c-cce8d190da5d" />
   <Project Path="31_Interface_2/31_Interface_2.csproj" Id="51cc1e31-c559-4ac3-8a04-b5fffb22076b" />
+  <Project Path="32_Generic_Type/32_Generic_Type.csproj" Id="72a2f3d7-8735-4232-8515-9cc568a65d25" />
+  <Project Path="32_Generic_Type_2_Inheritance/32_Generic_Type_2_Inheritance.csproj" Id="5e6ef481-94c3-432d-ae44-751f800d8ef9" />
+  <Project Path="33_Generic_mimari/33_Generic_mimari.csproj" Id="ea069e77-c9d8-443b-8c53-37dc158a1b86" />
+  <Project Path="34_Ado.Net/34_Ado.Net.csproj" Id="630b62ab-7a61-44b8-8f9c-9a2113b75eb7" />
 </Solution>
