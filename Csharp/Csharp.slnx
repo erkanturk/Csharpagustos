@@ -64,4 +64,6 @@
   <Project Path="32_Generic_Type_2_Inheritance/32_Generic_Type_2_Inheritance.csproj" Id="5e6ef481-94c3-432d-ae44-751f800d8ef9" />
   <Project Path="33_Generic_mimari/33_Generic_mimari.csproj" Id="ea069e77-c9d8-443b-8c53-37dc158a1b86" />
   <Project Path="34_Ado.Net/34_Ado.Net.csproj" Id="630b62ab-7a61-44b8-8f9c-9a2113b75eb7" />
+  <Project Path="35_Form_Elementleri/35_Form_Elementleri.csproj" Id="3ae30c64-e092-4673-a1eb-986b172a4018" />
+  <Project Path="36_BasitHesapMakinesi/36_BasitHesapMakinesi.csproj" Id="9eafbbe4-d6d5-4a89-b66d-16b65cc51f5b" />
 </Solution>

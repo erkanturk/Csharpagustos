@@ -33,7 +33,7 @@
         {
             Console.WriteLine(x);
         }
-        
+      
         static void Yaz(string y, int sayi)
         {
             Console.WriteLine(y, sayi);
