@@ -22,7 +22,7 @@
             Test<double> test = new Test<double>();
             Test<string> test2 = new Test<string>();
 
-            test.NonGeneric = 123.45;
+           // test.NonGeneric = 123.45;
             test.GenericField = 123.45;
             test2.GenericField = "123.45";
         }
