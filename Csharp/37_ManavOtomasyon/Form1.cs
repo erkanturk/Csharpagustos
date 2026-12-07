@@ -99,13 +99,9 @@ namespace _37_ManavOtomasyon
 
                 return false;
             }
-            if (!double.TryParse(txt_manavKilo.Text, out deger2))
-            {
-
-                return false;
-            }
+          
             deger2 = Convert.ToDouble(txt_halKilo.Text);
-            deger2 = Convert.ToDouble(txt_manavKilo.Text);
+         
 
             return true;
         }
@@ -249,42 +245,43 @@ namespace _37_ManavOtomasyon
 
         private void btn_satisyap_Click(object sender, EventArgs e)
         {
-            double alinacakKilo=Convert.ToDouble(txt_manavKilo.Text);
             using var context = new DataContext();
             string secilenUrunFull = lstManavListe.SelectedItem?.ToString();
-            if (secilenUrunFull == null)
+            if(secilenUrunFull == null)
             {
                 MessageBox.Show($"Lütfen bir ürün seçiniz", "Bilgi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-            
             string[] urunParts = secilenUrunFull.Split(' ');
             string secilenUrunAdi = urunParts[0].Trim();
-           
-            var halUrun = context.Manavlar.FirstOrDefault(m => m.Ad == secilenUrunAdi);
-            if (halUrun == null)
+            if (!int.TryParse(txt_manavKilo.Text, out int alinacakKilo) || alinacakKilo <= 0)
             {
-                MessageBox.Show($"Ürün Bulunamadı", "Bilgi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show($"Lütfen geçerli bir kilo giriniz", "Bilgi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-            halUrun.Stok -= alinacakKilo;
-
+            var manavUrunu = context.Manavlar.FirstOrDefault(m => m.Ad == secilenUrunAdi);
+            if (manavUrunu == null|| manavUrunu.Stok < alinacakKilo)
+            {
+                MessageBox.Show($"Ürün Bulunamadı veya yeterli stok yok", "Bilgi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            manavUrunu.Stok -= alinacakKilo;
             context.Satislar.Add(new Satis
             {
                 UrunAdi = secilenUrunAdi,
                 Miktar = alinacakKilo,
                 SatisTarihi = DateTime.Now
             });
-            if (halUrun.Stok == 0)
+            if(manavUrunu.Stok == 0)
             {
-                context.Manavlar.Remove(halUrun);
+                context.Manavlar.Remove(manavUrunu);
             }
-            lst_Musteri.Items.Add($"{secilenUrunAdi}-{alinacakKilo} kg - {DateTime.Now.ToString("HH:mm")}");
-            MessageBox.Show("Satış başarılı");
+            lst_Musteri.Items.Add($"{secilenUrunAdi} {alinacakKilo} kg Satış Tarihi {DateTime.Now}");
+            context.SaveChanges();
+            MessageBox.Show($"Satış başarı ile tamamlandı", "Bilgi", MessageBoxButtons.OK, MessageBoxIcon.Information);
             txt_manavKilo.Clear();
+           
             GuncelleManavUrunler();
-            Satis();
-
         }
 
         private void cmbManavKategori_SelectedIndexChanged(object sender, EventArgs e)
