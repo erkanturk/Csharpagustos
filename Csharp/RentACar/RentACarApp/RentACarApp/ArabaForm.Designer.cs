@@ -223,6 +223,7 @@
             dtg_arabalar.ReadOnly = true;
             dtg_arabalar.Size = new Size(542, 643);
             dtg_arabalar.TabIndex = 13;
+            dtg_arabalar.DoubleClick += dtg_arabalar_DoubleClick;
             // 
             // label1
             // 
@@ -255,6 +256,7 @@
             btn_Kiralamalar.TabIndex = 16;
             btn_Kiralamalar.Text = "Kiralamalar";
             btn_Kiralamalar.UseVisualStyleBackColor = false;
+            btn_Kiralamalar.Click += btn_Kiralamalar_Click;
             // 
             // btn_arabaGetir
             // 
@@ -268,6 +270,7 @@
             btn_arabaGetir.TabIndex = 15;
             btn_arabaGetir.Text = "Araba Getir";
             btn_arabaGetir.UseVisualStyleBackColor = false;
+            btn_arabaGetir.Click += btn_arabaGetir_Click;
             // 
             // ArabaForm
             // 
@@ -284,6 +287,7 @@
             Controls.Add(btn_arabaGetir);
             Name = "ArabaForm";
             Text = "ArabaForm";
+            Load += ArabaForm_Load;
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)dtg_arabalar).EndInit();

@@ -14,5 +14,10 @@ namespace RentACarApp
         {
             InitializeComponent();
         }
+
+        public AracEkleForm(int id) : this()
+        {
+            // Initialize the form for editing an existing car
+        }
     }
 }

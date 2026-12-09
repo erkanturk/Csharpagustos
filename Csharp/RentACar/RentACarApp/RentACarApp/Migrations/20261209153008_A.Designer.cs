@@ -12,8 +12,8 @@ using RentACarApp.Data;
 namespace RentACarApp.Migrations
 {
     [DbContext(typeof(DataContext))]
-    [Migration("20261207165414_ABC")]
-    partial class ABC
+    [Migration("20261209153008_A")]
+    partial class A
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -113,7 +113,7 @@ namespace RentACarApp.Migrations
                     b.Property<DateTime>("DegerlendirmeTarihi")
                         .HasColumnType("datetime2");
 
-                    b.Property<int>("Durumu")
+                    b.Property<int>("Durum")
                         .HasColumnType("int");
 
                     b.Property<int>("KiralamaId")

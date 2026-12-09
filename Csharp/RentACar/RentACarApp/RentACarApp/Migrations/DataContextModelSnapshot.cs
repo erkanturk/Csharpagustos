@@ -110,7 +110,7 @@ namespace RentACarApp.Migrations
                     b.Property<DateTime>("DegerlendirmeTarihi")
                         .HasColumnType("datetime2");
 
-                    b.Property<int>("Durumu")
+                    b.Property<int>("Durum")
                         .HasColumnType("int");
 
                     b.Property<int>("KiralamaId")

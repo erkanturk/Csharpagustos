@@ -72,6 +72,7 @@
             btnOnayla.TabIndex = 6;
             btnOnayla.Text = "Onayla";
             btnOnayla.UseVisualStyleBackColor = false;
+            btnOnayla.Click += btnOnayla_Click;
             // 
             // btnYenile
             // 
@@ -85,6 +86,7 @@
             btnYenile.TabIndex = 5;
             btnYenile.Text = "Yenile";
             btnYenile.UseVisualStyleBackColor = false;
+            btnYenile.Click += btnYenile_Click;
             // 
             // panel1
             // 
@@ -108,6 +110,7 @@
             btnReddet.TabIndex = 4;
             btnReddet.Text = "Reddet";
             btnReddet.UseVisualStyleBackColor = false;
+            btnReddet.Click += btnReddet_Click;
             // 
             // dgvBildirimler
             // 
@@ -158,6 +161,7 @@
             btnDuzenle.TabIndex = 6;
             btnDuzenle.Text = "Düzenle";
             btnDuzenle.UseVisualStyleBackColor = false;
+            btnDuzenle.Click += btnDuzenle_Click;
             // 
             // btnAracSil
             // 
@@ -171,6 +175,7 @@
             btnAracSil.TabIndex = 4;
             btnAracSil.Text = "Araç Sil";
             btnAracSil.UseVisualStyleBackColor = false;
+            btnAracSil.Click += btnAracSil_Click;
             // 
             // btnAracEkle
             // 
@@ -184,6 +189,7 @@
             btnAracEkle.TabIndex = 5;
             btnAracEkle.Text = "Araç Ekle";
             btnAracEkle.UseVisualStyleBackColor = false;
+            btnAracEkle.Click += btnAracEkle_Click;
             // 
             // tabPage2
             // 
@@ -225,6 +231,7 @@
             btnMarkaSil.TabIndex = 2;
             btnMarkaSil.Text = "Marka Sil";
             btnMarkaSil.UseVisualStyleBackColor = false;
+            btnMarkaSil.Click += btnMarkaSil_Click;
             // 
             // btnMarkaEkle
             // 
@@ -238,6 +245,7 @@
             btnMarkaEkle.TabIndex = 3;
             btnMarkaEkle.Text = "Marka Ekle";
             btnMarkaEkle.UseVisualStyleBackColor = false;
+            btnMarkaEkle.Click += btnMarkaEkle_Click;
             // 
             // pnlMarkaButtons
             // 

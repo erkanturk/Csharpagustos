@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace RentACarApp.Migrations
 {
     /// <inheritdoc />
-    public partial class ABC : Migration
+    public partial class A : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -140,7 +140,7 @@ namespace RentACarApp.Migrations
                     Tipi = table.Column<int>(type: "int", nullable: false),
                     TalepTarihi = table.Column<DateTime>(type: "datetime2", nullable: false),
                     YeniBitisTarihi = table.Column<DateTime>(type: "datetime2", nullable: true),
-                    Durumu = table.Column<int>(type: "int", nullable: false),
+                    Durum = table.Column<int>(type: "int", nullable: false),
                     AdminNotu = table.Column<string>(type: "nvarchar(500)", maxLength: 500, nullable: true),
                     DegerlendirmeTarihi = table.Column<DateTime>(type: "datetime2", nullable: false),
                     KiralamaId1 = table.Column<int>(type: "int", nullable: true),
