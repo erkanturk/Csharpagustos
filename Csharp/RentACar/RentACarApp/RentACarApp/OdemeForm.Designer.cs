@@ -56,6 +56,7 @@
             btnIptal.TabIndex = 41;
             btnIptal.Text = "İptal";
             btnIptal.UseVisualStyleBackColor = false;
+            btnIptal.Click += btnIptal_Click;
             // 
             // btnOde
             // 
@@ -69,6 +70,7 @@
             btnOde.TabIndex = 40;
             btnOde.Text = "Ödemeyi Tamamla";
             btnOde.UseVisualStyleBackColor = false;
+            btnOde.Click += btnOde_Click;
             // 
             // txtCVV
             // 
@@ -107,6 +109,7 @@
             txtKartNo.Name = "txtKartNo";
             txtKartNo.Size = new Size(224, 23);
             txtKartNo.TabIndex = 35;
+            txtKartNo.TextChanged += txtKartNo_TextChanged;
             // 
             // label6
             // 

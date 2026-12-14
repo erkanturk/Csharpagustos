@@ -88,6 +88,7 @@
             btn_Hesapla.TabIndex = 14;
             btn_Hesapla.Text = "Hesapla";
             btn_Hesapla.UseVisualStyleBackColor = false;
+            btn_Hesapla.Click += btn_Hesapla_Click;
             // 
             // btn_Kirala
             // 
@@ -100,6 +101,7 @@
             btn_Kirala.TabIndex = 13;
             btn_Kirala.Text = "🚖Kirala";
             btn_Kirala.UseVisualStyleBackColor = false;
+            btn_Kirala.Click += btn_Kirala_Click;
             // 
             // dtp_tSaat
             // 
