@@ -49,6 +49,7 @@
             btn_Kapat.TabIndex = 11;
             btn_Kapat.Text = "Kapat";
             btn_Kapat.UseVisualStyleBackColor = false;
+            btn_Kapat.Click += btn_Kapat_Click;
             // 
             // btn_KiralamaSil
             // 
@@ -62,6 +63,7 @@
             btn_KiralamaSil.TabIndex = 12;
             btn_KiralamaSil.Text = "Sil";
             btn_KiralamaSil.UseVisualStyleBackColor = false;
+            btn_KiralamaSil.Click += btn_KiralamaSil_Click;
             // 
             // btn_KiralamaDuzenle
             // 
@@ -75,6 +77,7 @@
             btn_KiralamaDuzenle.TabIndex = 13;
             btn_KiralamaDuzenle.Text = "Düzenle";
             btn_KiralamaDuzenle.UseVisualStyleBackColor = false;
+            btn_KiralamaDuzenle.Click += btn_KiralamaDuzenle_Click;
             // 
             // btn_YeniKiralama
             // 
@@ -88,6 +91,7 @@
             btn_YeniKiralama.TabIndex = 14;
             btn_YeniKiralama.Text = "Yeni Kiralama";
             btn_YeniKiralama.UseVisualStyleBackColor = false;
+            btn_YeniKiralama.Click += btn_YeniKiralama_Click;
             // 
             // dtg_kiralamalar
             // 
@@ -99,6 +103,8 @@
             dtg_kiralamalar.ReadOnly = true;
             dtg_kiralamalar.Size = new Size(928, 555);
             dtg_kiralamalar.TabIndex = 10;
+            dtg_kiralamalar.CellDoubleClick += dtg_kiralamalar_CellDoubleClick;
+            dtg_kiralamalar.SelectionChanged += dtg_kiralamalar_SelectionChanged;
             // 
             // label1
             // 
@@ -123,6 +129,7 @@
             Controls.Add(label1);
             Name = "KiralamaForm";
             Text = "KiralamaForm";
+            Load += KiralamaForm_Load;
             ((System.ComponentModel.ISupportInitialize)dtg_kiralamalar).EndInit();
             ResumeLayout(false);
             PerformLayout();

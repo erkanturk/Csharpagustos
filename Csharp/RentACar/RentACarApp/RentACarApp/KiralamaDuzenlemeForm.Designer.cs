@@ -57,6 +57,7 @@
             btn_Iptal.TabIndex = 47;
             btn_Iptal.Text = "İptal";
             btn_Iptal.UseVisualStyleBackColor = false;
+            btn_Iptal.Click += btn_Iptal_Click;
             // 
             // btn_Hesapla
             // 
@@ -69,6 +70,7 @@
             btn_Hesapla.TabIndex = 46;
             btn_Hesapla.Text = "Hesapla";
             btn_Hesapla.UseVisualStyleBackColor = false;
+            btn_Hesapla.Click += btn_Hesapla_Click;
             // 
             // btn_Kaydet
             // 
@@ -81,6 +83,7 @@
             btn_Kaydet.TabIndex = 45;
             btn_Kaydet.Text = "Kaydet";
             btn_Kaydet.UseVisualStyleBackColor = false;
+            btn_Kaydet.Click += btn_Kaydet_Click;
             // 
             // dtp_bitisSaat
             // 
@@ -236,6 +239,7 @@
             Controls.Add(label1);
             Name = "KiralamaDuzenlemeForm";
             Text = "KiralamaDuzenlemeForm";
+            Load += KiralamaDuzenlemeForm_Load;
             ResumeLayout(false);
             PerformLayout();
         }

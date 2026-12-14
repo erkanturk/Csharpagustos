@@ -89,7 +89,6 @@ namespace _19_SortedList
             //    Console.WriteLine(item.Key + " " + item.Value);
             //}
             #endregion
-
             #region Ödev
             /* Sözlük uygulaması TR-EN
             * sozluk.Add("kitap", "book");
