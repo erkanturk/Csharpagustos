@@ -63,7 +63,8 @@ namespace RentACarApp
                 context.Markalar.Add(marka);
                 context.SaveChanges();
                 LoadData();
-                MessageBox.Show($"Marka başarıyla eklendi: {markaAd}", "Bilgi", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show($"Marka başarıyla eklendi: {markaAd}", "Bilgi", 
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }
 

@@ -104,6 +104,7 @@
             btnIptal.TabIndex = 36;
             btnIptal.Text = "İptal";
             btnIptal.UseVisualStyleBackColor = false;
+            btnIptal.Click += btnIptal_Click;
             // 
             // btnKaydet
             // 
@@ -117,6 +118,7 @@
             btnKaydet.TabIndex = 35;
             btnKaydet.Text = "Kaydet";
             btnKaydet.UseVisualStyleBackColor = false;
+            btnKaydet.Click += btnKaydet_Click;
             // 
             // chkAktif
             // 

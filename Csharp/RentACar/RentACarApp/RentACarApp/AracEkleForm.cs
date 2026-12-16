@@ -54,6 +54,10 @@ namespace RentACarApp
             }
         }
 
+
+
+
+
         private void btnKaydet_Click(object sender, EventArgs e)
         {
             if (cmbMarka.SelectedValue == null || string.IsNullOrWhiteSpace(txtModel.Text) || string.IsNullOrWhiteSpace(txtPlaka.Text))

@@ -328,8 +328,9 @@ namespace RentACarApp
 
         private void btn_Kapat_Click(object sender, EventArgs e)
         {
-            KiralamaDuzenlemeForm duzenlemeForm = new KiralamaDuzenlemeForm(_secilenKiralama, _musteri);
-            duzenlemeForm.ShowDialog();
+            ArabaForm araba = new ArabaForm(_musteri);
+            this.Hide();
+            araba.ShowDialog();
             this.Close();
         }
     }
